@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动端 UI 视觉闭环"
+  short_description: "L0–L3 视觉分级、正交终审、零造色红线与防假绿灯双色快拍架构"
+  default_prompt: "Use $mobile-ui-visual-loop to plan or audit mobile UI visual verification with L0–L3 evidence tiers, orthogonal sign-off, strict design-token compliance, and dual-theme screenshot verification."

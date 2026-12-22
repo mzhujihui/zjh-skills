@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>方案对比与拍板示意图</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 28px; width: 1200px;
+    background: #f5f7fb; color: #0f172a;
+    font: 14px/1.55 -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+  }
+  .header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 20px; }
+  .title { margin: 0; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
+  .subtitle { margin: 4px 0 0; color: #475569; font-size: 14px; }
+  .pill { background: #dbeafe; color: #1d4ed8; font-weight: 600; font-size: 12px; padding: 4px 12px; border-radius: 999px; }
+
+  .grid { display: grid; grid-template-columns: 380px 1fr; gap: 20px; align-items: start; }
+  .panel { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 18px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04); }
+  .panel-title { font-size: 15px; font-weight: 700; margin: 0 0 12px; display: flex; align-items: center; gap: 8px; }
+
+  .phone-stage {
+    position: relative; background: #0f172a; border-radius: 24px; padding: 10px;
+    overflow: hidden; min-height: 460px; display: flex; align-items: center; justify-content: center;
+  }
+  .phone-stage img { width: 100%; border-radius: 16px; display: block; }
+  .placeholder { color: #94a3b8; font-size: 13px; text-align: center; padding: 40px 20px; }
+  /* 按真实截图坐标调整高亮标注框 */
+  .callout-box {
+    position: absolute; top: 34%; left: 10%; width: 80%; height: 14%;
+    border: 3px solid #ef4444; border-radius: 10px; background: rgba(239, 68, 68, 0.08);
+  }
+  .callout-tag {
+    position: absolute; top: -14px; right: 8px; background: #ef4444; color: #fff;
+    font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+  }
+
+  .options { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .opt-card { border: 1.5px solid #e2e8f0; border-radius: 14px; padding: 16px; background: #fff; }
+  .opt-card.recommended { border-color: #2563eb; background: #f8fbff; }
+  .opt-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .opt-name { font-size: 16px; font-weight: 700; }
+  .rec-tag { background: #2563eb; color: #fff; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; }
+  .alt-tag { background: #e2e8f0; color: #334155; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px; }
+  ul.pts { margin: 8px 0 0; padding-left: 18px; color: #334155; }
+  ul.pts li { margin-bottom: 6px; }
+
+  .decision-bar {
+    margin-top: 16px; background: #fffbeb; border: 1px solid #fde68a;
+    border-radius: 14px; padding: 14px 18px;
+  }
+  .decision-bar h3 { margin: 0 0 6px; font-size: 14px; color: #92400e; }
+  .decision-bar p { margin: 0; color: #78350f; font-size: 13px; }
+</style>
+</head>
+<body>
+  <header class="header">
+    <div>
+      <h1 class="title">【替换标题】XX 交互方案对比与拍板</h1>
+      <p class="subtitle">用真实页面现场 + 双方案利弊对比，1 分钟对齐结论，避免返工</p>
+    </div>
+    <span class="pill">待产品 / 设计确认</span>
+  </header>
+
+  <main class="grid">
+    <section class="panel">
+      <h2 class="panel-title">1. 当前真实界面与待改区域</h2>
+      <div class="phone-stage">
+        <!-- 替换为真实截图: <img src="./current_screen.png" alt="当前界面" /> -->
+        <div class="placeholder">请替换为真实 App / 网页实拍截图<br/>并用红框精确圈出改动入口</div>
+        <div class="callout-box"><span class="callout-tag">待优化入口</span></div>
+      </div>
+    </section>
+
+    <div>
+      <section class="panel">
+        <h2 class="panel-title">2. 备选方案直观对比</h2>
+        <div class="options">
+          <div class="opt-card recommended">
+            <div class="opt-head">
+              <span class="opt-name">方案 A：轻提示就地确认</span>
+              <span class="rec-tag">推荐</span>
+            </div>
+            <ul class="pts">
+              <li><strong>体验优势</strong>：不打断当前操作流，用户 1 次点击即可完成确认。</li>
+              <li><strong>边界安全</strong>：对历史数据零破坏，兼容新老用户习惯。</li>
+              <li><strong>实现成本</strong>：纯端侧轻量实现，无需新增接口。</li>
+            </ul>
+          </div>
+
+          <div class="opt-card">
+            <div class="opt-head">
+              <span class="opt-name">方案 B：强制拦截跳转</span>
+              <span class="alt-tag">备选</span>
+            </div>
+            <ul class="pts">
+              <li><strong>体验优势</strong>：规则强约束，阻断全部异常输入。</li>
+              <li><strong>潜在代价</strong>：误伤边界正常场景，打断主路径转化。</li>
+              <li><strong>实现成本</strong>：需双端与后端联合改规则，联调周期长。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="decision-bar">
+          <h3>需要你拍板的 1 件事</h3>
+          <p>是否按「方案 A（轻提示就地确认）」推进？如果同意，今天即可完成实现并出双色实拍图复验。</p>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

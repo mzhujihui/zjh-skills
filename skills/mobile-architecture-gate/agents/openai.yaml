@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动端架构红灯闸门"
+  short_description: "编码前只读架构体检、端云职责收敛与反代码腐化门禁"
+  default_prompt: "Use $mobile-architecture-gate to run a read-only architectural review before implementation, check the 3 red-flag questions and 5 dimensions, and report concrete recommendations in plain language."

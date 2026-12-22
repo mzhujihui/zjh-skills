@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动端并行交付"
+  short_description: "多工作树并发调度、分层验证防高频税与线性合流规范"
+  default_prompt: "Use $parallel-mobile-delivery to plan parallel worktrees, file ownership boundaries, layered verification, and linear rebase integration for this mobile delivery sprint."

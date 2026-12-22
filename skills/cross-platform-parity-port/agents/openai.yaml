@@ -1,0 +1,4 @@
+interface:
+  display_name: "跨端移植与双向纠偏"
+  short_description: "单端先行跨端 1:1 移植、禁搬黑名单、资源四层归位与双向反向纠偏规范"
+  default_prompt: "Use $cross-platform-parity-port to port a feature across iOS and Android using shared contracts, anti-hack guardrails, experience checklists, and bidirectional bug correction."

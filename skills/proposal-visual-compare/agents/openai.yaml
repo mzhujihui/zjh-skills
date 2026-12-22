@@ -1,0 +1,4 @@
+interface:
+  display_name: "方案拍板对比图"
+  short_description: "基于真实截图与方案对比模板生成 2x 高清 PNG 决策图"
+  default_prompt: "Use $proposal-visual-compare to build a clear 2x PNG visual comparison board from real screenshots and option cards before asking stakeholders for a decision."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "批量图片质检发布流水线"
+  short_description: "低质图片 MD5 去重分流、1:1 视觉质检、HTML 批量对比审核与对象存储发布"
+  default_prompt: "Use $batch-media-qa-pipeline to triage a batch of low-resolution images, deduplicate by MD5, build an interactive HTML comparison review page, and dry-run/publish approved outputs to object storage."
