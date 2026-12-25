@@ -60,4 +60,4 @@ AI 辅助开发 UI 时最常见的翻车不是编译报错，而是**“静态�
 
 ## 4. 双色自动化快拍与防「假绿灯」架构原理
 
-完整的模拟器确定性就绪握手协议、两阶段并发锁（全局构建锁 + 单设备 UDID 锁）、分级退出码与三态布局证据可用性状态机（`usable` / `manual_check_required` / `unusable`），详见 [references/dual-theme-snap-architecture.md](references/dual-theme-snap-architecture.md)。
+完整的模拟器确定性就绪握手协议、两阶段并发锁（全局构建锁 + 单设备 UDID 锁 / `mkdir` 多设备原子锁池）、双色左右对照拼图辅图定位、分级退出码与三态布局证据可用性状态机（`usable` / `manual_check_required` / `unusable`），详见 [references/dual-theme-snap-architecture.md](references/dual-theme-snap-architecture.md)；开箱即用的脱敏 iOS 模拟器原子锁池参考脚本见 [scripts/sim-pool.sh](scripts/sim-pool.sh)。
