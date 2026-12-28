@@ -17,7 +17,7 @@
 | [**parallel-mobile-delivery**](./skills/parallel-mobile-delivery/) | 多 Worktree 并行调度（重编译池 vs 轻只读池）、热点文件独占、分层验证砍“高频税”与线性 Rebase 合流 | `npx skills add mzhujihui/zjh-skills --path skills/parallel-mobile-delivery` |
 | [**mobile-architecture-gate**](./skills/mobile-architecture-gate/) | 编码前只读架构红灯闸门：按需触发/豁免、动工前 3 问、端云职责收敛准则与五维反腐化红灯表 | `npx skills add mzhujihui/zjh-skills --path skills/mobile-architecture-gate` |
 | [**mobile-ui-visual-loop**](./skills/mobile-ui-visual-loop/) | L0–L3 分层取证 × 正交终审模型、严禁 AI 自造配色红线、6 项读图 + 5 类微观硬伤与防“假绿灯”双色快拍架构 | `npx skills add mzhujihui/zjh-skills --path skills/mobile-ui-visual-loop` |
-| [**cross-platform-parity-port**](./skills/cross-platform-parity-port/) | 单端先行到跨端 1:1 移植、平台 Hack 禁搬黑名单、资源四层归位、八大静态门禁与双向反向纠偏闭环 | `npx skills add mzhujihui/zjh-skills --path skills/cross-platform-parity-port` |
+| [**cross-platform-parity-port**](./skills/cross-platform-parity-port/) | 单端先行到多端（iOS / Android / 鸿蒙）1:1 移植、新端冷启动六大基座先行红线、里程碑 X 光体检、防假绿灯静态门禁与双向反向纠偏闭环 | `npx skills add mzhujihui/zjh-skills --path skills/cross-platform-parity-port` |
 
 ### 设计协作与多模态资产流水线
 
