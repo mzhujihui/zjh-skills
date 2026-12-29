@@ -3,7 +3,7 @@
 面向 AI Coding Agent（Claude Code、Codex、Antigravity / Gemini CLI 等）的个人工程化 Skill 武器库，聚焦**原生移动端（iOS / Android）并行交付、架构守门、UI 视觉验收闭环、跨端对齐与多模态资产批处理**。
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Skills-7-2563eb" alt="7 Skills" />
+  <img src="https://img.shields.io/badge/Skills-8-2563eb" alt="8 Skills" />
   <img src="https://img.shields.io/badge/Focus-Mobile%20%26%20AI%20Engineering-0f766e" alt="Mobile & AI Engineering" />
   <img src="https://img.shields.io/badge/License-MIT-yellow" alt="MIT License" />
 </p>
@@ -26,6 +26,7 @@
 | [**figma-batch-icons**](./skills/figma-batch-icons/) | 将 Figma 容器节点下的成组 Icon 批量导出为配对 SVG（高亮/置灰态）并生成资源映射表 | `npx skills add mzhujihui/zjh-skills --path skills/figma-batch-icons` |
 | [**proposal-visual-compare**](./skills/proposal-visual-compare/) | 基于真实界面截图叠加红框标注与方案 A/B 对比卡，零依赖调用无头 Chrome 一键输出 2x PNG 决策图 | `npx skills add mzhujihui/zjh-skills --path skills/proposal-visual-compare` |
 | [**batch-media-qa-pipeline**](./skills/batch-media-qa-pipeline/) | 大规模低质图片 MD5 去重分流、1:1 质检、离线交互式 HTML 双图对比审核页与对象存储预检发布流水线 | `npx skills add mzhujihui/zjh-skills --path skills/batch-media-qa-pipeline` |
+| [**drawcast-video**](./skills/drawcast-video/) | 本地 `drawcast@2.0.0` CLI + 双轨并发中文配音（免费 `edge-tts` / `gemini-api tts`），按独立观众视角自动生成并视觉验收 1080p 白板科普 MP4 | `npx skills add mzhujihui/zjh-skills --path skills/drawcast-video` |
 
 ---
 
@@ -47,6 +48,7 @@ npx skills add mzhujihui/zjh-skills --path skills/<skill-name>
 /proposal-visual-compare       # 渲染基于真实截图的 2x 方案对比图
 /batch-media-qa-pipeline       # 跑批量低质图片去重质检与审核页生成
 /figma-batch-icons             # 批量导出 Figma 图标并生成映射表
+/drawcast-video                # 生成并视觉验收 1080p 中文配音白板动画视频
 ```
 
 ## 配套个人全局规则

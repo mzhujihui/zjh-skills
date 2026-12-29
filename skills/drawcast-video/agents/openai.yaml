@@ -1,0 +1,4 @@
+interface:
+  display_name: "Drawcast 白板动画视频"
+  short_description: "用 drawcast@2.0.0 与双轨中文配音生成面向独立观众的 1080p 白板科普 MP4"
+  default_prompt: "Use $drawcast-video to write a cold-viewer-first Drawcast 2.0 whiteboard script, visually verify its layout sheet, synthesize narrated audio, and render a verified 1080p MP4 video."
