@@ -59,5 +59,5 @@
 1. **原生无窗后台优先**：iOS 全程优先纯后台 `xcrun simctl`（装包/启动/切色/截屏/录屏均无需打开 `Simulator.app` 前台窗口，100% 零切屏）；Android 后台跑批优先 `emulator -no-window`。
 2. **桌面宿主 IDE（小程序/小游戏开发者工具等 Electron/NW.js 应用）防切屏真实边界**：
    - 自动化脚本严禁执行 `osascript -e 'tell application ... to activate'` 抢夺焦点；
-   - **macOS 空间隔离实测边界**：关闭系统自动切空间（`NSGlobalDomain AppleSpacesSwitchOnActivate=0` 与 `com.apple.dock workspaces-auto-swoosh=false`）并配置 `com.apple.spaces app-bindings` 将宿主绑至副屏独立 Space，仅能保护主显示器不弹窗；当宿主通过 CLI（如 `cli auto`）新建窗口并调用 `activateIgnoringOtherApps` 时，macOS `WindowServer` 仍会强切宿主所在物理屏的 Space。因此高频逻辑应先走无头单测/Node 压测，真模拟器收口优先复用已打开的常驻会话通过底层 CDP/自动化端口静默抓帧；若需多物理屏 100% 零切屏，需挂载独立虚拟显示器（Virtual Display，如开源免费 DeskPad 或 BetterDisplay）并将模拟器窗口隔离至虚拟屏。
+   - **macOS 空间隔离实测边界**：关闭系统自动切空间（`NSGlobalDomain AppleSpacesSwitchOnActivate=0` 与 `com.apple.dock workspaces-auto-swoosh=false`）并配置 `com.apple.spaces app-bindings` 将宿主绑至副屏独立 Space，仅能保护主显示器不弹窗；当宿主通过 CLI（如 `cli auto`）新建窗口并调用 `activateIgnoringOtherApps` 时，macOS `WindowServer` 仍会强切宿主所在物理屏的 Space。因此高频逻辑应先走无头单测/Node 压测，真模拟器收口优先复用已打开的常驻会话通过底层 CDP/自动化端口静默抓帧（禁用虚拟屏软件，防系统蓝屏与光标黑洞）。
 3. **CLI 防僵死三件套**：非交互命令必传项目信任参数（如 `--trust-project` 防首次弹窗挂死）、外层调用必设硬超时（Timeout）主动回收僵死进程、单实例桌面工具配合单槽独占文件锁串行访问并在退出时立即释锁。
